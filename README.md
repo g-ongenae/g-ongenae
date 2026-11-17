@@ -30,6 +30,8 @@ My current focus are:
 - _(archived)_ [PR Review Collector](https://github.com/g-ongenae/pr-review-collector): A web extension to pass feedbacks from reviewers to AI
 - [duck](https://github.com/g-ongenae/duck): A token free, non artificial, non intelligence - [Try it!](https://g-ongenae.github.io/duck)
 - [unduck](https://github.com/g-ongenae/unduck): Fork of [unduck](https://github.com/T3-Content/unduck) with easy config - [Use it!](https://g-ongenae.github.io/unduck)
+- [My GitHub Stars](https://github.com/g-ongenae/github-stars): an easier way to explore the repositories you starred on GitHub.
+- [GitHub Actions Viewer](https://github.com/g-ongenae/github-action-viewer): an easier way to monitor your repositories' GitHub Actions.
 
 ---
 
@@ -47,6 +49,7 @@ My current focus are:
 Or other domains:
 
 - _(archived)_ [Days](https://github.com/g-ongenae/days): In 2018, as student in CS, everyday for three months, I was challenging myself by playing with front tech (HTML, CSS and canvas vanilla JS) - [See it!](https://g-ongenae.github.io/days/src/)
+- [Meme Maker](https://github.com/g-ongenae/meme-maker): I was fed up with Imgflip and decided to make my own meme maker website.
 
 ---
 
