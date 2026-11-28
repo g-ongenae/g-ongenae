@@ -30,8 +30,9 @@ My current focus are:
 - _(archived)_ [PR Review Collector](https://github.com/g-ongenae/pr-review-collector): A web extension to pass feedbacks from reviewers to AI
 - [duck](https://github.com/g-ongenae/duck): A token free, non artificial, non intelligence - [Try it!](https://g-ongenae.github.io/duck)
 - [unduck](https://github.com/g-ongenae/unduck): Fork of [unduck](https://github.com/T3-Content/unduck) with easy config - [Use it!](https://g-ongenae.github.io/unduck)
-- [My GitHub Stars](https://github.com/g-ongenae/github-stars): an easier way to explore the repositories you starred on GitHub.
-- [GitHub Actions Viewer](https://github.com/g-ongenae/github-action-viewer): an easier way to monitor your repositories' GitHub Actions.
+- [GitHub Stars](https://github.com/g-ongenae/github-stars): An easier way to explore the repositories you starred on GitHub.
+- [GitHub Actions Viewer](https://github.com/g-ongenae/github-action-viewer): An easier way to monitor your repositories' GitHub Actions.
+- [userscripts](https://github.com/g-ongenae/userscripts): My userscripts installed with [Violentmonkey](https://violentmonkey.github.io/) and published on [Greasy Fork](https://greasyfork.org/en/users/1663163-guillaume-ongenae)
 
 ---
 
