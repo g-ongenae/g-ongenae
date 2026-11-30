@@ -33,6 +33,7 @@ My current focus are:
 - [GitHub Stars](https://github.com/g-ongenae/github-stars): An easier way to explore the repositories you starred on GitHub.
 - [GitHub Actions Viewer](https://github.com/g-ongenae/github-action-viewer): An easier way to monitor your repositories' GitHub Actions.
 - [userscripts](https://github.com/g-ongenae/userscripts): My userscripts installed with [Violentmonkey](https://violentmonkey.github.io/) and published on [Greasy Fork](https://greasyfork.org/en/users/1663163-guillaume-ongenae)
+- [stack](https://github.com/g-ongenae/stack): My small set of skills.
 
 ---
 
